@@ -23,7 +23,7 @@ Conference
 -----
 
 * **Wenlong Chen**,  Naoki Kiyohara, Harrison Bo Hua Zhu, Jacob Curran-Sebastian, Samir Bhatt, Yingzhen Li. Recurrent Memory for Online Interdomain Gaussian Processes. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2502.08736) [`[code]`](https://github.com/harrisonzhu508/HIPPOSVGP/tree/main)
-* I. Shavindra Jayasekera\*, Jacob Si\*, Filippo Valdettaro, **Wenlong Chen**, A. Aldo Faisal, Yingzhen Li. Variational Uncertainty Decomposition for In-Context Learning. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2509.02327) [`[code]`](https://github.com/jacobyhsi/VUD)
+* I. Shavindra Jayasekera, Jacob Si, Filippo Valdettaro, **Wenlong Chen**, A. Aldo Faisal, Yingzhen Li. Variational Uncertainty Decomposition for In-Context Learning. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2509.02327) [`[code]`](https://github.com/jacobyhsi/VUD)
 * Yohan Jung, Hyungi Lee, **Wenlong Chen**, Thomas Möllenhoff, Yingzhen Li, Juho Lee, Mohammad Emtiyaz Khan. Compact Memory for Continual Logistic Regression. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2511.09167) [`[code]`](https://github.com/team-approx-bayes/compact_memory_code)
 * **Wenlong Chen**, Yegor Klochkov, Yang Liu. Post-hoc Bias Scoring Is Optimal For Fair Classification. ICLR 2024 (**Spotlight**) [`[link]`](https://arxiv.org/abs/2310.05725) [`[code]`](https://github.com/chenw20/BiasScore)
 * **Wenlong Chen**, Yingzhen Li. Calibrating Transformers via Sparse Gaussian Processes. ICLR 2023 [`[link]`](https://arxiv.org/abs/2303.02444) [`[code]`](https://github.com/chenw20/SGPA)
