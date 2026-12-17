@@ -15,13 +15,10 @@ Selected Publications
 ======
 A complete list of publications can be found on my [Google Scholar](https://scholar.google.com/citations?user=UFIDCfQAAAAJ&hl=en) profile.
 
-Preprint
------
-* Naoki Kiyohara, Harrison Bo Hua Zhu,  Riccardo El Hassanin, Zhuo Sun, **Wenlong Chen**, Samir Bhatt, Yingzhen Li. Interdomain Attention: Beyond Token-Level Key-Value Memory. Preprint 2026 [`[link]`](https://arxiv.org/abs/2605.24330)
-
 Conference
 -----
 
+* Naoki Kiyohara, Harrison Bo Hua Zhu,  Riccardo El Hassanin, Zhuo Sun, **Wenlong Chen**, Samir Bhatt, Yingzhen Li. Interdomain Attention: Beyond Token-Level Key-Value Memory. ICLR 2027 [`[link]`](https://arxiv.org/abs/2605.24330)
 * **Wenlong Chen**,  Naoki Kiyohara, Harrison Bo Hua Zhu, Jacob Curran-Sebastian, Samir Bhatt, Yingzhen Li. Recurrent Memory for Online Interdomain Gaussian Processes. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2502.08736) [`[code]`](https://github.com/harrisonzhu508/HIPPOSVGP/tree/main)
 * I. Shavindra Jayasekera, Jacob Si, Filippo Valdettaro, **Wenlong Chen**, A. Aldo Faisal, Yingzhen Li. Variational Uncertainty Decomposition for In-Context Learning. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2509.02327) [`[code]`](https://github.com/jacobyhsi/VUD)
 * Yohan Jung, Hyungi Lee, **Wenlong Chen**, Thomas Möllenhoff, Yingzhen Li, Juho Lee, Mohammad Emtiyaz Khan. Compact Memory for Continual Logistic Regression. NeurIPS 2025 [`[link]`](https://arxiv.org/abs/2511.09167) [`[code]`](https://github.com/team-approx-bayes/compact_memory_code)
